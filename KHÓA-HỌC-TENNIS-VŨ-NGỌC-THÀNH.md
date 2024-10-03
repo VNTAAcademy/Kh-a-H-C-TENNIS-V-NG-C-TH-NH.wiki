@@ -1,0 +1,6 @@
+Vũ Ngọc Thành, nhà sáng lập Học viện VNTA, là một huấn luyện viên tài năng, người đã đem đến cho cộng đồng những khóa học tennis hiện đại với chất lượng hàng đầu, phù hợp cho mọi đối tượng và lứa tuổi. Với sự nỗ lực không ngừng và triết lý đào tạo tiên tiến, các khóa học tennis của anh không chỉ tập trung vào việc phát triển kỹ thuật chơi mà còn đảm bảo hiệu quả tối ưu cho từng học viên, giúp họ tiến bộ vượt bậc trong từng buổi tập luyện. Sứ mệnh của HLV Vũ Ngọc Thành là mang đến trải nghiệm học tennis đẳng cấp và hoàn hảo cho tất cả học viên, từ người mới bắt đầu đến những vận động viên có kinh nghiệm.
+
+![](https://vntaacademyvn.wordpress.com/wp-content/uploads/2024/09/khoa-hoc-tennis-vu-ngoc-thanh-vnta-academy-10.jpg?w=1024)
+
+Điểm đặc biệt của Học viện VNTA không chỉ nằm ở sự tận tâm của đội ngũ huấn luyện viên, mà còn ở sự hợp tác với những chuyên gia hàng đầu trong lĩnh vực tennis. VNTA tự hào có sự hợp tác đào tạo với bậc thầy huấn luyện tennis quốc tế, ông Christopher Tran – một trong những huấn luyện viên uy tín nhất thế giới. Ông Christopher Tran là người đã sở hữu rất nhiều chứng chỉ danh giá, là minh chứng cho kinh nghiệm và thành tựu nổi bật trong sự nghiệp huấn luyện của ông.
+Xem chi tiết tại : [VNTA](https://vntaacademy.com/khoa-hoc/khoa-hoc-tennis/khoa-hoc-tennis-vu-ngoc-thanh/
